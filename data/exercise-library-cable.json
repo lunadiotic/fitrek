@@ -1,0 +1,1691 @@
+[
+  {
+    "id": "0007",
+    "name": "alternate lateral pulldown",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "rhomboids"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the cable machine with your back straight and feet flat on the ground.",
+      "Grasp the handles with an overhand grip, slightly wider than shoulder-width apart.",
+      "Lean back slightly and pull the handles towards your chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the peak of the movement, then slowly release the handles back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The alternate lateral pulldown is a cable machine exercise targeting the latissimus dorsi, with secondary emphasis on the biceps and rhomboids. It involves pulling handles towards the chest in an alternating fashion, focusing on back strength and muscle engagement.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0007.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0148",
+    "name": "cable alternate shoulder press",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "triceps",
+      "upper back"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart and grasp the handles of the cable machine with an overhand grip.",
+      "Position your hands at shoulder height, with your palms facing forward.",
+      "Keep your core engaged and your back straight.",
+      "Press one handle up and forward until your arm is fully extended.",
+      "Pause for a moment at the top, then slowly lower the handle back to the starting position.",
+      "Repeat with the other arm.",
+      "Alternate between arms for the desired number of repetitions."
+    ],
+    "description": "The cable alternate shoulder press is a strength exercise targeting the deltoid muscles. It involves pressing one cable handle overhead at a time, alternating arms, and requires stability and coordination.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0148.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0149",
+    "name": "cable alternate triceps extension",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing the cable machine with your feet shoulder-width apart.",
+      "Hold the cable handle with your right hand and bring your arm up so that your upper arm is parallel to the ground and your elbow is bent at a 90-degree angle.",
+      "Keep your upper arm stationary and extend your forearm backward, fully straightening your arm.",
+      "Pause for a moment, then slowly return to the starting position.",
+      "Repeat with your left arm.",
+      "Continue alternating arms for the desired number of repetitions."
+    ],
+    "description": "The cable alternate triceps extension is an isolation exercise targeting the triceps using a cable machine. It involves extending the arm at the elbow while keeping the upper arm stationary, alternating between arms.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0149.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0150",
+    "name": "cable bar lateral pulldown",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "rhomboids",
+      "rear deltoids"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable pulley to a high position and attach a straight bar.",
+      "Sit facing the cable machine with your feet flat on the ground and your knees slightly bent.",
+      "Grasp the bar with an overhand grip, slightly wider than shoulder-width apart.",
+      "Lean back slightly and keep your chest up, maintaining a slight arch in your lower back.",
+      "Pull the bar down towards your chest, leading with your elbows and squeezing your shoulder blades together.",
+      "Pause for a moment at the bottom of the movement, then slowly return the bar to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable bar lateral pulldown is a strength exercise targeting the latissimus dorsi (lats) using a cable machine and a straight bar attachment. It also engages the biceps, rhomboids, and rear deltoids. The movement involves pulling the bar down towards the chest while maintaining proper posture and control.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0150.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0151",
+    "name": "cable bench press",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine to chest height and attach the handles.",
+      "Stand facing away from the machine with your feet shoulder-width apart.",
+      "Grasp the handles with an overhand grip and step forward to create tension in the cables.",
+      "Position your feet firmly on the ground and engage your core.",
+      "Bend your elbows and bring your hands to shoulder level, keeping your elbows at a 90-degree angle.",
+      "Push the handles forward, extending your arms fully in front of you.",
+      "Pause for a moment, then slowly reverse the movement, bringing your hands back to shoulder level.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable bench press is a chest exercise performed using a cable machine. It targets the pectoral muscles and also works the triceps and shoulders. The movement is similar to a traditional bench press but uses cables for constant tension throughout the range of motion.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0151.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0152",
+    "name": "cable concentration extension (on knee)",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on a bench or chair with your knees bent and feet flat on the ground.",
+      "Hold the cable handle with your right hand and place your elbow on the inside of your right knee.",
+      "Extend your arm fully, keeping your elbow stationary and close to your knee.",
+      "Pause for a moment at the top, then slowly lower your arm back to the starting position.",
+      "Repeat for the desired number of repetitions, then switch sides."
+    ],
+    "description": "The cable concentration extension (on knee) is an isolation exercise targeting the triceps. It is performed seated, using a cable machine, with the working arm's elbow braced against the inside of the knee to stabilize the movement and focus on triceps extension.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0152.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0153",
+    "name": "cable cross-over lateral pulldown",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "rhomboids",
+      "rear deltoids"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a cable handle to each side of a cable machine at shoulder height.",
+      "Stand in the middle of the machine with your feet shoulder-width apart.",
+      "Grasp the handles with an overhand grip and step back to create tension in the cables.",
+      "Lean forward slightly from the hips, keeping your back straight and your chest up.",
+      "Pull the handles down and across your body, squeezing your shoulder blades together.",
+      "Pause for a moment at the bottom of the movement, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable cross-over lateral pulldown is a cable machine exercise targeting the latissimus dorsi, with secondary emphasis on the biceps, rhomboids, and rear deltoids. It involves pulling cables down and across the body, requiring coordination and control.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0153.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0154",
+    "name": "cable cross-over reverse fly",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a D-handle to each low pulley cable and stand in the middle of the cable crossover machine.",
+      "Grasp the handles with a pronated grip (palms facing down) and take a step forward, positioning your feet shoulder-width apart.",
+      "Bend your knees slightly and lean forward at the waist, keeping your back straight and your abs engaged.",
+      "With your arms extended out to the sides and slightly bent at the elbows, exhale and squeeze your shoulder blades together as you pull the cables back and upward in a reverse fly motion.",
+      "Pause for a moment at the peak contraction, then inhale and slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable cross-over reverse fly is an isolation exercise targeting the rear deltoids, with secondary emphasis on the rhomboids and trapezius. It is performed using a cable crossover machine and requires good posture, control, and coordination.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0154.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0155",
+    "name": "cable cross-over variation",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable pulleys to chest height.",
+      "Stand in the center of the cable machine with one foot in front of the other.",
+      "Grasp the handles with your palms facing down and your arms extended out to the sides.",
+      "Take a step forward, keeping your arms slightly bent.",
+      "With a slight bend in your elbows, bring your hands together in front of your chest.",
+      "Pause for a moment, then slowly return your arms back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable cross-over variation is a chest exercise performed using a cable machine. It targets the pectoral muscles and also engages the deltoids and triceps. The movement involves bringing the handles together in front of the chest while maintaining a slight bend in the elbows.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0155.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0157",
+    "name": "cable deadlift",
+    "bodyPart": "upper legs",
+    "targetMuscle": "glutes",
+    "secondaryMuscles": [
+      "hamstrings",
+      "quadriceps",
+      "lower back"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing the cable machine with your feet shoulder-width apart.",
+      "Bend at the hips and knees, lowering your torso until your back is parallel to the ground.",
+      "Grasp the cable handles with an overhand grip, keeping your arms straight and your shoulders back.",
+      "Engage your glutes and hamstrings to lift the cable handles, extending your hips and standing up straight.",
+      "Pause for a moment at the top, then slowly lower the cable handles back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable deadlift is a compound exercise targeting the glutes, with secondary emphasis on the hamstrings, quadriceps, and lower back. It involves lifting a cable from a lowered position by hinging at the hips and extending the body to a standing position.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0157.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0158",
+    "name": "cable decline fly",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine to a decline position.",
+      "Stand facing away from the machine with your feet shoulder-width apart.",
+      "Hold the handles with your palms facing forward and your arms extended straight out in front of you.",
+      "Keeping a slight bend in your elbows, open your arms out to the sides in a controlled motion.",
+      "Pause for a moment at the fully extended position, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable decline fly is an isolation exercise targeting the pectoral muscles using a cable machine set to a decline angle. It emphasizes the lower chest and involves controlled arm movement to stretch and contract the chest muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0158.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0159",
+    "name": "cable decline seated wide-grip row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the decline bench facing the cable machine with your feet securely placed on the footrests.",
+      "Grasp the cable attachment with a wide overhand grip, palms facing down.",
+      "Lean back slightly, keeping your back straight and your core engaged.",
+      "Pull the cable towards your lower chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the peak of the contraction, then slowly release the cable back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable decline seated wide-grip row is a strength exercise targeting the upper back, performed on a decline bench using a cable machine. It also engages the biceps and forearms as secondary muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0159.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0160",
+    "name": "cable floor seated wide-grip row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the floor with your legs extended and your back straight.",
+      "Attach a cable handle to a low pulley and position the cable machine behind you.",
+      "Grasp the handle with a wide overhand grip, palms facing down.",
+      "Lean back slightly, keeping your back straight and your chest lifted.",
+      "Pull the handle towards your waist, squeezing your shoulder blades together.",
+      "Pause for a moment at the top of the movement, then slowly release the handle back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable floor seated wide-grip row is a strength exercise targeting the upper back, performed seated on the floor using a cable machine. It emphasizes scapular retraction and upper back engagement, with secondary activation of the biceps and forearms.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0160.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0161",
+    "name": "cable forward raise",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "triceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart and your knees slightly bent.",
+      "Hold the cable handle with an overhand grip, palms facing down, and your arms fully extended in front of you.",
+      "Keeping your arms straight, raise the cable handle up to shoulder level.",
+      "Pause for a moment at the top, then slowly lower the cable handle back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable forward raise is an isolation exercise targeting the deltoid muscles of the shoulders. It involves lifting a cable handle in front of the body to shoulder height, emphasizing shoulder strength and stability.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0161.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0162",
+    "name": "cable front raise",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "triceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart and grasp the cable handle with an overhand grip.",
+      "Keep your back straight and your core engaged.",
+      "Raise the cable handle in front of you, keeping your arms straight and your palms facing down.",
+      "Continue lifting until your arms are parallel to the floor.",
+      "Pause for a moment at the top, then slowly lower the cable handle back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable front raise is a shoulder exercise that targets the deltoid muscles, particularly the anterior (front) delts. It involves lifting a cable handle in front of the body to shoulder height, emphasizing controlled movement and muscle engagement.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0162.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0164",
+    "name": "cable front shoulder raise",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "trapezius",
+      "biceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart and grasp the cable handle with an overhand grip.",
+      "Keep your back straight and your core engaged.",
+      "Raise the cable handle in front of you, keeping your arms straight and your palms facing down.",
+      "Continue lifting until your arms are parallel to the floor.",
+      "Pause for a moment at the top, then slowly lower the cable handle back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable front shoulder raise is an isolation exercise that targets the deltoid muscles of the shoulders, using a cable machine to provide constant tension throughout the movement. It also engages the trapezius and biceps as secondary muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0164.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0165",
+    "name": "cable hammer curl (with rope)",
+    "bodyPart": "upper arms",
+    "targetMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand upright with your feet shoulder-width apart and a slight bend in your knees.",
+      "Hold the cable rope attachment with an underhand grip, palms facing each other, and your arms fully extended.",
+      "Keeping your upper arms stationary, exhale and curl the weights while contracting your biceps.",
+      "Continue to raise the cable rope attachment until your biceps are fully contracted and the rope is at shoulder level.",
+      "Hold the contracted position for a brief pause as you squeeze your biceps.",
+      "Inhale and slowly begin to lower the cable rope attachment back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable hammer curl (with rope) is an isolation exercise targeting the biceps and forearms, performed using a cable machine with a rope attachment. It emphasizes the brachialis and brachioradialis muscles, providing constant tension throughout the movement.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0165.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0167",
+    "name": "cable high row (kneeling)",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a cable machine at chest height.",
+      "Kneel down in front of the cable machine and grab the bar with an overhand grip, hands shoulder-width apart.",
+      "Sit back on your heels, keeping your back straight and your core engaged.",
+      "Pull the bar towards your upper abdomen, squeezing your shoulder blades together.",
+      "Pause for a moment at the top of the movement, then slowly release the bar back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable high row (kneeling) is a strength exercise targeting the upper back, performed using a cable machine while kneeling. It emphasizes scapular retraction and upper back engagement, with secondary involvement of the biceps and shoulders.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0167.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0168",
+    "name": "cable hip adduction",
+    "bodyPart": "upper legs",
+    "targetMuscle": "adductors",
+    "secondaryMuscles": [
+      "glutes",
+      "quadriceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach the ankle cuff to your ankle and stand facing the cable machine.",
+      "Position yourself far enough away from the machine so that there is tension on the cable.",
+      "Place your hands on the machine for support.",
+      "Keeping your leg straight, slowly move your leg across your body towards the midline.",
+      "Pause for a moment at the end of the movement, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable hip adduction targets the adductor muscles of the inner thigh using a cable machine. It involves moving the leg across the body against resistance, helping to strengthen and tone the adductors.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0168.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0169",
+    "name": "cable incline bench press",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the bench to a 45-degree incline.",
+      "Attach the cable handles to the high pulleys.",
+      "Sit on the bench facing the cable machine with your feet flat on the ground.",
+      "Grasp the handles with an overhand grip and bring them to shoulder height.",
+      "Push the handles forward and upward until your arms are fully extended.",
+      "Pause for a moment, then slowly lower the handles back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable incline bench press is a chest exercise performed on an incline bench using cable handles. It targets the upper pectorals and also works the deltoids and triceps. The cable resistance provides constant tension throughout the movement, making it effective for building strength and muscle in the upper chest.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0169.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0170",
+    "name": "cable incline fly (on stability ball)",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Set up a stability ball at an incline angle.",
+      "Attach the cable handles to the high pulleys of a cable machine.",
+      "Sit on the stability ball facing away from the machine, with your feet firmly planted on the ground.",
+      "Grasp the cable handles with an overhand grip, palms facing forward.",
+      "Lean forward slightly, keeping your back straight and core engaged.",
+      "With a controlled motion, bring your arms out to the sides, keeping a slight bend in your elbows.",
+      "Continue the motion until your arms are parallel to the ground.",
+      "Pause for a moment, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable incline fly on a stability ball is a chest isolation exercise that uses cables and a stability ball to target the pectoral muscles while also engaging the core and stabilizer muscles. The instability of the ball increases the balance and coordination required.",
+    "difficulty": "advanced",
+    "category": "strength",
+    "gifUrl": "/exercises/0170.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0171",
+    "name": "cable incline fly",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine to a low position and attach the handles.",
+      "Sit on an incline bench with your back against the pad and feet flat on the floor.",
+      "Grasp the handles with an overhand grip and extend your arms straight out in front of you.",
+      "Keeping a slight bend in your elbows, open your arms out to the sides in a controlled motion.",
+      "Pause for a moment at the fully extended position, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable incline fly is an isolation exercise targeting the upper chest (pectorals) using a cable machine. It involves opening and closing the arms in a fly motion while lying on an incline bench, providing constant tension throughout the movement.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0171.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0172",
+    "name": "cable incline pushdown",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a high pulley cable machine.",
+      "Stand facing away from the machine with your feet shoulder-width apart.",
+      "Grasp the bar with an overhand grip, hands slightly wider than shoulder-width apart.",
+      "Lean forward slightly and keep your back straight.",
+      "Pull the bar down towards your thighs by extending your elbows.",
+      "Pause for a moment at the bottom, then slowly return the bar to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable incline pushdown is an isolation exercise targeting the latissimus dorsi, performed using a cable machine with a straight bar attachment. It emphasizes controlled movement and proper form to effectively engage the lats while also involving the triceps and shoulders as secondary muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0172.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0173",
+    "name": "cable incline triceps extension",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine to a low pulley position.",
+      "Attach a straight bar to the cable.",
+      "Stand facing away from the machine with your feet shoulder-width apart.",
+      "Grasp the bar with an overhand grip and extend your arms straight overhead.",
+      "Lean forward slightly, keeping your back straight and core engaged.",
+      "Bend your elbows and lower the bar behind your head, keeping your upper arms close to your ears.",
+      "Pause for a moment, then extend your arms back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable incline triceps extension is an isolation exercise targeting the triceps using a cable machine. It requires the user to stand facing away from the machine and extend the arms overhead, emphasizing triceps engagement.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0173.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0174",
+    "name": "cable judo flip",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing the cable machine with your feet shoulder-width apart.",
+      "Hold the cable handle with both hands at chest level, palms facing down.",
+      "Engage your core and rotate your torso to the right, pulling the cable across your body.",
+      "As you rotate, pivot your back foot and allow your hips to rotate naturally.",
+      "Extend your arms fully and finish the movement by flipping the cable handle over your shoulder.",
+      "Return to the starting position by reversing the movement, rotating your torso back to the center.",
+      "Repeat the movement on the opposite side.",
+      "Continue alternating sides for the desired number of repetitions."
+    ],
+    "description": "The cable judo flip is a rotational core exercise that targets the abs, obliques, and shoulders using a cable machine. It mimics the motion of a judo throw, requiring coordination, core strength, and controlled movement.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0174.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0175",
+    "name": "cable kneeling crunch",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope handle to a high pulley and kneel down facing away from the machine.",
+      "Hold the rope handle with both hands and place it behind your head, keeping your elbows out to the sides.",
+      "Keeping your hips stationary, flex your waist and crunch your torso down towards your thighs.",
+      "Pause for a moment at the bottom, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable kneeling crunch is an abdominal exercise performed using a cable machine with a rope attachment. It targets the abs and also engages the obliques. The movement involves kneeling, holding the rope behind the head, and crunching the torso down towards the thighs.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0175.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0176",
+    "name": "cable kneeling triceps extension",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope handle to a high pulley and kneel down facing the cable machine.",
+      "Grasp the rope with a neutral grip (palms facing each other) and bring your hands to the sides of your head.",
+      "Keep your elbows close to your head and your upper arms stationary throughout the exercise.",
+      "Extend your forearms by contracting your triceps until your arms are fully extended.",
+      "Pause for a moment, then slowly return to the starting position by bending your elbows.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable kneeling triceps extension is an isolation exercise targeting the triceps using a cable machine. It requires kneeling in front of a high pulley and extending the arms to work the triceps.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0176.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0177",
+    "name": "cable lateral pulldown (with rope attachment)",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope attachment to the cable machine at a high position.",
+      "Stand facing the machine with your feet shoulder-width apart.",
+      "Grasp the rope with an overhand grip, palms facing each other.",
+      "Keep your back straight and lean slightly back.",
+      "Pull the rope down towards your sides, squeezing your shoulder blades together.",
+      "Pause for a moment at the bottom of the movement.",
+      "Slowly release the tension and allow the rope to return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable lateral pulldown (with rope attachment) is a strength exercise targeting the latissimus dorsi (lats) using a cable machine with a rope attachment. It also engages the biceps and forearms as secondary muscles. The movement involves pulling the rope down towards your sides while maintaining proper posture and squeezing the shoulder blades together.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0177.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0178",
+    "name": "cable lateral raise",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "traps",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart and grasp the cable handles with an overhand grip.",
+      "Keep your arms straight and your core engaged.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Pause for a moment at the top, then slowly lower your arms back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable lateral raise is an isolation exercise that targets the deltoid muscles, particularly the lateral (middle) head. It is performed using a cable machine, which provides constant tension throughout the movement. This exercise helps build shoulder width and strength.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0178.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0179",
+    "name": "cable low fly",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach the handles to the low pulleys of a cable machine and select an appropriate weight.",
+      "Stand in the middle of the machine with your feet shoulder-width apart and a slight bend in your knees.",
+      "Grasp the handles with an overhand grip and extend your arms out to the sides, keeping a slight bend in your elbows.",
+      "Maintaining control, slowly bring your arms forward in a sweeping motion, crossing them in front of your body.",
+      "Pause for a moment at the peak of the movement, feeling the stretch in your chest muscles.",
+      "Reverse the motion and slowly return your arms to the starting position, keeping tension on your chest muscles throughout.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable low fly is an isolation exercise targeting the pectoral muscles using a cable machine. It involves bringing the arms together in front of the body from a low starting position, emphasizing the lower and inner chest.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0179.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0180",
+    "name": "cable low seated row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the machine with your feet flat on the footrests and your knees slightly bent.",
+      "Grasp the handles with an overhand grip, palms facing down.",
+      "Keep your back straight and lean slightly forward, maintaining a slight bend in your elbows.",
+      "Pull the handles towards your body, squeezing your shoulder blades together.",
+      "Pause for a moment at the peak of the movement, then slowly release the handles back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable low seated row is a strength exercise targeting the upper back, performed on a cable machine. It also engages the biceps and forearms as secondary muscles. The movement involves pulling the cable handles toward the torso while maintaining a straight back and squeezing the shoulder blades together.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0180.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0182",
+    "name": "cable lying close-grip curl",
+    "bodyPart": "upper arms",
+    "targetMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a low pulley cable machine.",
+      "Lie face up on a flat bench with your feet flat on the ground.",
+      "Grasp the bar with an underhand grip, hands shoulder-width apart.",
+      "Extend your arms fully, keeping your elbows close to your sides.",
+      "Keeping your upper arms stationary, curl the bar towards your chest by contracting your biceps.",
+      "Pause for a moment at the top, squeezing your biceps.",
+      "Slowly lower the bar back to the starting position, fully extending your arms.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable lying close-grip curl is an isolation exercise targeting the biceps, performed lying on a bench with a cable machine. It emphasizes strict form and constant tension on the biceps.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0182.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0184",
+    "name": "cable lying extension pullover (with rope attachment)",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope to a cable machine and set the pulley at the highest position.",
+      "Lie down on a bench with your head towards the cable machine.",
+      "Hold the rope with both hands and extend your arms straight up above your chest.",
+      "Keeping your arms straight, slowly lower the rope behind your head while maintaining control.",
+      "Pause for a moment at the bottom, then slowly raise the rope back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable lying extension pullover (with rope attachment) is an isolation exercise targeting the lats, performed lying on a bench with a cable machine. It requires maintaining proper form and control throughout the movement to effectively engage the back muscles while minimizing risk to the shoulders.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0184.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0185",
+    "name": "cable lying fly",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach the handles to the cables and lie flat on a bench with your feet flat on the ground.",
+      "Hold the handles with your palms facing each other and your arms extended straight above your chest.",
+      "Keeping a slight bend in your elbows, lower your arms out to the sides in a wide arc until you feel a stretch in your chest.",
+      "Pause for a moment, then squeeze your chest muscles to bring your arms back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable lying fly is a chest isolation exercise performed on a bench using cable machines. It targets the pectoral muscles and also engages the deltoids and triceps as secondary muscles. The movement involves lowering the arms in a wide arc and then bringing them back together, focusing on squeezing the chest.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0185.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0186",
+    "name": "cable lying triceps extension v. 2",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope handle to a low pulley cable machine.",
+      "Lie down on a flat bench facing up, with your head towards the cable machine.",
+      "Grasp the rope handle with both hands, palms facing each other, and extend your arms straight up over your chest.",
+      "Keeping your upper arms stationary, slowly lower the rope handle towards your forehead by bending your elbows.",
+      "Pause for a moment at the bottom, then extend your arms back up to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable lying triceps extension v. 2 is an isolation exercise targeting the triceps, performed lying on a bench with a rope attachment on a low pulley cable machine. It emphasizes controlled elbow extension and is commonly used to build triceps strength and size.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0186.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0188",
+    "name": "cable middle fly",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach cables to both sides of a cable machine at chest height.",
+      "Stand in the center of the machine with one foot slightly in front of the other.",
+      "Grasp the handles with an overhand grip and extend your arms out to the sides.",
+      "Keep a slight bend in your elbows and maintain a slight forward lean.",
+      "Engage your chest muscles and bring your arms forward in a sweeping motion.",
+      "Pause for a moment at the center, then slowly return your arms back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable middle fly is an isolation exercise targeting the pectoral muscles using a cable machine. It emphasizes chest development and also engages the deltoids and triceps as secondary muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0188.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0189",
+    "name": "cable one arm bent over row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing a cable machine with your feet shoulder-width apart.",
+      "Bend your knees slightly and hinge forward at the hips, keeping your back straight.",
+      "Grasp the cable handle with one hand, palm facing inward, and extend your arm fully.",
+      "Pull the cable handle towards your body, keeping your elbow close to your side, until your hand reaches your lower chest.",
+      "Pause for a moment, then slowly extend your arm back to the starting position.",
+      "Repeat for the desired number of repetitions, then switch sides."
+    ],
+    "description": "The cable one arm bent over row is a unilateral pulling exercise that targets the upper back, requiring core stability and coordination. It is performed using a cable machine and emphasizes controlled movement and proper form.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0189.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0190",
+    "name": "cable one arm curl",
+    "bodyPart": "upper arms",
+    "targetMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing the cable machine with your feet shoulder-width apart.",
+      "Grasp the cable handle with an underhand grip, palm facing up.",
+      "Keep your elbow close to your side and slowly curl your forearm up towards your shoulder.",
+      "Pause for a moment at the top, then slowly lower your forearm back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable one arm curl is an isolation exercise targeting the biceps using a cable machine. It allows for constant tension throughout the movement, making it effective for muscle growth and strength development in the biceps and forearms.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0190.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0191",
+    "name": "cable one arm lateral bent-over",
+    "bodyPart": "chest",
+    "targetMuscle": "pectorals",
+    "secondaryMuscles": [
+      "deltoids",
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart, facing a cable machine.",
+      "Grasp the handle with one hand and step back to create tension on the cable.",
+      "Bend forward at the waist, keeping your back straight and your core engaged.",
+      "Extend your arm out to the side, parallel to the ground, with a slight bend in your elbow.",
+      "Slowly bring your arm back to the starting position, maintaining control throughout the movement.",
+      "Repeat for the desired number of repetitions, then switch sides."
+    ],
+    "description": "The cable one arm lateral bent-over is an isolation exercise targeting the pectoral muscles, performed using a cable machine. It involves extending one arm laterally while bent over, focusing on chest activation with secondary involvement of the deltoids and trapezius.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0191.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0192",
+    "name": "cable one arm lateral raise",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "traps",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart, facing the cable machine.",
+      "Hold the cable handle with one hand, palm facing down, and stand far enough away from the machine so that there is tension on the cable.",
+      "Keep your arm straight and slowly raise it out to the side until it is parallel to the ground.",
+      "Pause for a moment at the top, then slowly lower your arm back down to the starting position.",
+      "Repeat for the desired number of repetitions, then switch sides."
+    ],
+    "description": "The cable one arm lateral raise is an isolation exercise targeting the deltoid muscles, particularly the lateral (side) head. It is performed using a cable machine, which provides constant tension throughout the movement. This exercise helps build shoulder width and strength.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0192.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0193",
+    "name": "cable one arm straight back high row (kneeling)",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a handle to a cable machine at waist height.",
+      "Kneel down facing the cable machine and grab the handle with one hand.",
+      "Keep your back straight and your core engaged.",
+      "Pull the handle towards your chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the top of the movement.",
+      "Slowly release the handle back to the starting position.",
+      "Repeat for the desired number of repetitions.",
+      "Switch sides and repeat the exercise with the other arm."
+    ],
+    "description": "The cable one arm straight back high row (kneeling) is an exercise that targets the upper back, performed using a cable machine. It also engages the biceps and shoulders, and is done in a kneeling position to help isolate the upper back muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0193.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0194",
+    "name": "cable overhead triceps extension (rope attachment)",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope to a cable machine at a high position.",
+      "Stand facing away from the machine with your feet shoulder-width apart.",
+      "Grasp the rope with both hands, palms facing each other, and bring your hands above your head.",
+      "Keep your upper arms close to your head and your elbows pointing forward.",
+      "Slowly lower the rope behind your head by bending your elbows.",
+      "Pause for a moment, then extend your arms back up to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable overhead triceps extension (rope attachment) is an isolation exercise targeting the triceps using a cable machine and rope attachment. It requires the user to extend the arms overhead, emphasizing triceps engagement while also involving the shoulders for stabilization.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0194.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0195",
+    "name": "cable preacher curl",
+    "bodyPart": "upper arms",
+    "targetMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine so that the preacher curl pad is at chest height.",
+      "Sit on the preacher curl bench and place your upper arms on the pad, gripping the cable attachment with an underhand grip.",
+      "Keep your back straight and your elbows tucked in at your sides.",
+      "Slowly curl the cable attachment up towards your shoulders, squeezing your biceps at the top of the movement.",
+      "Pause for a moment, then slowly lower the cable attachment back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable preacher curl is an isolation exercise targeting the biceps using a cable machine and a preacher curl pad. It emphasizes strict form and constant tension on the biceps throughout the movement.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0195.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0196",
+    "name": "cable pull through (with rope)",
+    "bodyPart": "upper legs",
+    "targetMuscle": "glutes",
+    "secondaryMuscles": [
+      "hamstrings",
+      "lower back"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing away from the cable machine with your feet shoulder-width apart.",
+      "Grab the rope attachment with both hands and step forward, creating tension in the cable.",
+      "Bend at the hips and lower your upper body until it is parallel to the ground, keeping your back straight.",
+      "Engage your glutes and hamstrings to pull your body back up to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable pull through (with rope) is a hip hinge exercise that targets the glutes, with secondary emphasis on the hamstrings and lower back. It is performed using a cable machine and a rope attachment, focusing on hip extension and posterior chain activation.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0196.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0197",
+    "name": "cable pulldown (pro lat bar)",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the seat height so that your thighs are parallel to the ground and your feet are flat on the floor.",
+      "Grasp the lat bar with an overhand grip, slightly wider than shoulder-width apart.",
+      "Sit down and lean back slightly, keeping your chest up and your back straight.",
+      "Pull the bar down towards your chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the bottom of the movement, then slowly release the bar back up to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable pulldown (pro lat bar) is a strength exercise that targets the latissimus dorsi (lats) and also works the biceps and forearms. It is performed using a cable machine with a pro lat bar attachment.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0197.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0198",
+    "name": "cable pulldown",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable pulldown machine so that the seat is at a comfortable height and the knee pad is secured.",
+      "Sit on the seat with your back straight and your feet flat on the ground.",
+      "Grasp the cable bar with an overhand grip, slightly wider than shoulder-width apart.",
+      "Lean back slightly and engage your core.",
+      "Pull the cable bar down towards your chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the bottom of the movement, then slowly release the bar back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable pulldown is a strength exercise targeting the latissimus dorsi (lats) using a cable machine. It is commonly performed to build upper back strength and muscle mass.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0198.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0199",
+    "name": "cable pushdown (straight arm) v. 2",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a high pulley cable machine.",
+      "Stand facing the machine with your feet shoulder-width apart and a slight bend in your knees.",
+      "Grasp the bar with an overhand grip, keeping your arms straight and your palms facing down.",
+      "Engage your core and keep your back straight as you exhale and push the bar down towards your thighs.",
+      "Pause for a moment at the bottom, then slowly return the bar to the starting position while inhaling.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable pushdown (straight arm) v. 2 is an isolation exercise primarily targeting the latissimus dorsi (lats) using a cable machine with a straight bar attachment. It also engages the triceps and shoulders as secondary muscles. The movement requires maintaining straight arms and a stable core throughout the exercise.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0199.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0200",
+    "name": "cable pushdown (with rope attachment)",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope attachment to a high pulley on a cable machine.",
+      "Stand facing the machine with your feet shoulder-width apart and a slight bend in your knees.",
+      "Grasp the rope with an overhand grip, palms facing each other.",
+      "Keep your elbows close to your sides and your upper arms stationary throughout the exercise.",
+      "Exhale and push the rope downward by extending your elbows until your arms are fully extended.",
+      "Pause for a moment, then inhale and slowly return to the starting position by allowing your elbows to flex.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable pushdown (with rope attachment) is an isolation exercise targeting the triceps. It is performed using a cable machine with a rope attachment, focusing on extending the elbows to work the triceps while also engaging the forearms as secondary muscles.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0200.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0201",
+    "name": "cable pushdown",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a high pulley cable machine.",
+      "Stand facing the machine with your feet shoulder-width apart and a slight bend in your knees.",
+      "Grasp the bar with an overhand grip, hands shoulder-width apart.",
+      "Keep your elbows close to your sides and your upper arms stationary.",
+      "Exhale and push the bar down until your elbows are fully extended.",
+      "Pause for a moment, then inhale and slowly return the bar to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable pushdown is an isolation exercise targeting the triceps using a cable machine. It is commonly performed to build strength and size in the triceps, with some engagement of the forearms. The movement is controlled and requires proper form to maximize effectiveness and minimize risk of injury.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0201.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0202",
+    "name": "cable rear delt row (stirrups)",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "trapezius",
+      "rhomboids",
+      "biceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a stirrup handle to a low cable pulley and stand facing the machine.",
+      "Grasp the handle with your left hand and take a step back with your right foot, positioning your body at a slight angle.",
+      "Bend your knees slightly and hinge forward at the hips, keeping your back straight and your core engaged.",
+      "With your left arm extended and your palm facing down, pull the handle towards your chest by retracting your shoulder blade.",
+      "Pause for a moment at the top of the movement, squeezing your shoulder blade.",
+      "Slowly release the handle back to the starting position and repeat for the desired number of repetitions.",
+      "Switch sides and repeat the exercise with your right arm."
+    ],
+    "description": "The cable rear delt row (stirrups) is an isolation exercise targeting the rear deltoids, with additional activation of the trapezius, rhomboids, and biceps. It is performed using a cable machine with a stirrup handle, focusing on shoulder retraction and control.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0202.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0203",
+    "name": "cable rear delt row (with rope)",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "trapezius",
+      "rhomboids",
+      "biceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a rope handle to a low pulley cable machine.",
+      "Stand facing the machine with your feet shoulder-width apart.",
+      "Grasp the rope handle with an overhand grip, palms facing each other.",
+      "Bend your knees slightly and hinge forward at the hips, keeping your back straight.",
+      "Keep your elbows slightly bent and pull the rope towards your chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the top of the movement, then slowly release the tension and return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable rear delt row (with rope) is an isolation exercise targeting the rear deltoids, with secondary emphasis on the trapezius, rhomboids, and biceps. It uses a cable machine and rope attachment to provide constant tension throughout the movement, helping to develop shoulder strength and stability.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0203.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0204",
+    "name": "cable rear drive",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders",
+      "back"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a handle to a low pulley cable machine and stand facing away from the machine.",
+      "Grasp the handle with an overhand grip and extend your arms straight out in front of you.",
+      "Keeping your elbows stationary, pull the handle back towards your body, squeezing your triceps at the end of the movement.",
+      "Slowly return the handle to the starting position and repeat for the desired number of repetitions."
+    ],
+    "description": "The cable rear drive is an isolation exercise targeting the triceps, performed using a cable machine. It also engages the shoulders and back as secondary muscles. The movement requires control and proper form to effectively target the triceps while minimizing strain on the shoulders and elbows.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0204.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0205",
+    "name": "cable rear pulldown",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "rhomboids",
+      "rear deltoids"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine so that the pulley is at the highest position.",
+      "Sit facing the machine with your feet flat on the ground and your knees slightly bent.",
+      "Grasp the cable attachment with an overhand grip, hands slightly wider than shoulder-width apart.",
+      "Lean back slightly, keeping your back straight and your chest up.",
+      "Pull the cable attachment down towards your chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the bottom of the movement, then slowly release the cable back up to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable rear pulldown is a strength exercise targeting the latissimus dorsi muscles, performed using a cable machine. It also engages the biceps, rhomboids, and rear deltoids. The movement involves pulling a cable attachment down towards the chest while seated, focusing on squeezing the shoulder blades together.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0205.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0206",
+    "name": "cable reverse curl",
+    "bodyPart": "upper arms",
+    "targetMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a low pulley cable machine.",
+      "Stand facing the machine with your feet shoulder-width apart and your knees slightly bent.",
+      "Grasp the bar with an underhand grip, hands shoulder-width apart.",
+      "Keep your elbows close to your sides and your upper arms stationary throughout the exercise.",
+      "Exhale and curl the bar up towards your shoulders, contracting your biceps.",
+      "Pause for a moment at the top, squeezing your biceps.",
+      "Inhale and slowly lower the bar back to the starting position, fully extending your arms.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable reverse curl is an isolation exercise targeting the biceps and forearms using a cable machine. It emphasizes the brachialis and brachioradialis muscles due to the reverse grip.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0206.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0207",
+    "name": "cable reverse-grip pushdown",
+    "bodyPart": "upper arms",
+    "targetMuscle": "triceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a straight bar to a high pulley cable machine.",
+      "Stand facing the machine with your feet shoulder-width apart.",
+      "Grasp the bar with an underhand grip, palms facing up, and your hands shoulder-width apart.",
+      "Keep your elbows close to your sides and your upper arms stationary throughout the exercise.",
+      "Using your triceps, push the bar down until your arms are fully extended and your triceps are contracted.",
+      "Pause for a moment, then slowly return the bar to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable reverse-grip pushdown is an isolation exercise targeting the triceps, performed using a cable machine with a straight bar and an underhand grip. It emphasizes triceps activation while also engaging the forearms.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0207.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0208",
+    "name": "cable reverse-grip straight back seated high row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the seat facing the cable machine with your feet flat on the floor.",
+      "Grasp the cable attachment with an underhand grip, palms facing up, and your hands shoulder-width apart.",
+      "Keep your back straight and lean slightly forward from your hips.",
+      "Pull the cable towards your torso by retracting your shoulder blades and squeezing your back muscles.",
+      "Pause for a moment at the peak of the contraction, then slowly release the cable back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable reverse-grip straight back seated high row targets the upper back using a cable machine. It involves pulling a cable attachment towards your torso with an underhand grip while keeping your back straight and engaging your back muscles.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0208.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0209",
+    "name": "cable reverse preacher curl",
+    "bodyPart": "upper arms",
+    "targetMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine so that the preacher curl pad is at chest height.",
+      "Sit on the preacher curl bench and place your upper arms on the pad, with your palms facing down and your elbows fully extended.",
+      "Grab the cable handles with an underhand grip, shoulder-width apart.",
+      "Keeping your upper arms stationary, exhale and curl the handles towards your shoulders, contracting your biceps.",
+      "Pause for a moment at the top of the movement, squeezing your biceps.",
+      "Inhale and slowly lower the handles back to the starting position, fully extending your elbows.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable reverse preacher curl is an isolation exercise targeting the biceps, performed using a cable machine and a preacher curl bench. It emphasizes the brachialis and forearm muscles due to the reverse (pronated) grip.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0209.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0210",
+    "name": "cable reverse wrist curl",
+    "bodyPart": "lower arms",
+    "targetMuscle": "forearms",
+    "secondaryMuscles": [
+      "forearms",
+      "wrists"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a cable to a low pulley and sit on a bench facing the cable machine.",
+      "Grasp the cable handle with an overhand grip, palms facing down.",
+      "Rest your forearms on your thighs, with your wrists hanging off the edge.",
+      "Keeping your forearms stationary, exhale and curl your wrists upward as far as possible.",
+      "Pause for a moment at the top, then inhale and slowly lower your wrists back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable reverse wrist curl is an isolation exercise targeting the forearms, specifically the wrist extensors. It is performed using a cable machine and focuses on strengthening the muscles responsible for wrist extension.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0210.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0211",
+    "name": "cable russian twists (on stability ball)",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques",
+      "lower back"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on a stability ball with your feet flat on the ground and your knees bent at a 90-degree angle.",
+      "Hold the cable handle with both hands and extend your arms straight out in front of you.",
+      "Lean back slightly while keeping your back straight and your core engaged.",
+      "Twist your torso to the right, bringing the cable handle towards your right hip.",
+      "Pause for a moment, then twist your torso to the left, bringing the cable handle towards your left hip.",
+      "Continue alternating twists for the desired number of repetitions."
+    ],
+    "description": "Cable Russian Twists (on stability ball) are a core exercise that targets the abs, obliques, and lower back. The use of a stability ball increases the balance and coordination required, while the cable adds resistance for strength development.",
+    "difficulty": "advanced",
+    "category": "strength",
+    "gifUrl": "/exercises/0211.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0212",
+    "name": "cable seated crunch",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on a cable machine with your feet flat on the ground and your knees bent.",
+      "Hold the cable handle with both hands and position it behind your head.",
+      "Engage your abs and slowly curl your upper body forward, bringing your chest towards your knees.",
+      "Pause for a moment at the top, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable seated crunch is an abdominal exercise performed on a cable machine. It targets the abs and also works the obliques as secondary muscles. The movement involves curling the upper body forward against resistance, focusing on contracting the core.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0212.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0213",
+    "name": "cable seated high row (v-bar)",
+    "bodyPart": "back",
+    "targetMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "rhomboids",
+      "rear deltoids"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the cable machine with your feet flat on the floor and your knees slightly bent.",
+      "Grasp the v-bar attachment with an overhand grip, palms facing each other, and your hands shoulder-width apart.",
+      "Keep your back straight and lean slightly forward from the hips.",
+      "Pull the v-bar towards your torso by retracting your shoulder blades and squeezing your back muscles.",
+      "Pause for a moment at the peak of the contraction, then slowly release the tension and return to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable seated high row (v-bar) is a compound exercise targeting the latissimus dorsi, performed on a cable machine using a v-bar attachment. It also engages the biceps, rhomboids, and rear deltoids, making it effective for developing upper back strength and muscle definition.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0213.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0214",
+    "name": "cable seated one arm alternate row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on a bench facing a cable machine with your feet flat on the ground and knees slightly bent.",
+      "Grasp the handle with one hand and keep your arm fully extended in front of you.",
+      "Pull the handle towards your body, retracting your shoulder blade and keeping your elbow close to your side.",
+      "Pause for a moment at the top of the movement, squeezing your back muscles.",
+      "Slowly release the handle back to the starting position.",
+      "Repeat with the other arm.",
+      "Alternate between arms for the desired number of repetitions."
+    ],
+    "description": "The cable seated one arm alternate row is a strength exercise targeting the upper back, performed on a cable machine. It involves pulling a handle towards the body with one arm at a time, focusing on scapular retraction and controlled movement.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0214.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0215",
+    "name": "cable seated rear lateral raise",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "traps",
+      "rhomboids"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on a bench facing the cable machine with your feet flat on the ground.",
+      "Grasp the cable handles with an overhand grip and extend your arms straight in front of you.",
+      "Keeping your arms straight, slowly raise them out to the sides until they are parallel to the floor.",
+      "Pause for a moment at the top, then slowly lower your arms back to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable seated rear lateral raise is an isolation exercise targeting the rear deltoids, with secondary emphasis on the traps and rhomboids. It is performed seated at a cable machine, raising the arms laterally to shoulder height.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0215.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0216",
+    "name": "cable seated shoulder internal rotation",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "rotator cuff",
+      "triceps"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on a bench or chair facing the cable machine with your feet flat on the ground.",
+      "Hold the cable handle with your arm extended straight out in front of you, parallel to the ground.",
+      "Keep your elbow slightly bent and your shoulder blades pulled back and down.",
+      "Slowly rotate your arm inward, bringing the cable handle towards the center of your body.",
+      "Pause for a moment at the end of the movement, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions, then switch arms."
+    ],
+    "description": "The cable seated shoulder internal rotation is an isolation exercise targeting the deltoids and rotator cuff muscles. It is performed seated, using a cable machine to provide resistance as you internally rotate your shoulder.",
+    "difficulty": "beginner",
+    "category": "rehabilitation",
+    "gifUrl": "/exercises/0216.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0218",
+    "name": "cable seated wide-grip row",
+    "bodyPart": "back",
+    "targetMuscle": "upper back",
+    "secondaryMuscles": [
+      "biceps",
+      "forearms"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Sit on the cable row machine with your feet flat on the footrests and your knees slightly bent.",
+      "Grasp the handle with a wide overhand grip, palms facing down.",
+      "Keep your back straight and lean slightly forward from the hips.",
+      "Pull the handle towards your lower chest, squeezing your shoulder blades together.",
+      "Pause for a moment at the peak of the contraction.",
+      "Slowly release the handle back to the starting position, fully extending your arms.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable seated wide-grip row is a strength exercise targeting the upper back. It involves pulling a cable handle with a wide grip while seated, focusing on squeezing the shoulder blades together to engage the upper back muscles.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0218.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0219",
+    "name": "cable shoulder press",
+    "bodyPart": "shoulders",
+    "targetMuscle": "delts",
+    "secondaryMuscles": [
+      "triceps",
+      "upper back"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Adjust the cable machine so that the handles are at shoulder height.",
+      "Stand facing away from the machine with your feet shoulder-width apart.",
+      "Grasp the handles with an overhand grip and bring them up to shoulder level, with your elbows bent and pointing outwards.",
+      "Press the handles upwards until your arms are fully extended overhead.",
+      "Pause for a moment at the top, then slowly lower the handles back down to shoulder level.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable shoulder press is a compound exercise targeting the deltoid muscles using a cable machine. It involves pressing handles overhead from shoulder height, engaging the shoulders, triceps, and upper back.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0219.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0220",
+    "name": "cable shrug",
+    "bodyPart": "back",
+    "targetMuscle": "traps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand facing the cable machine with your feet shoulder-width apart.",
+      "Grasp the cable handles with an overhand grip and let your arms hang down in front of you.",
+      "Keeping your arms straight, shrug your shoulders up towards your ears.",
+      "Hold the contraction for a moment, then slowly lower your shoulders back down to the starting position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "description": "The cable shrug is an isolation exercise targeting the trapezius muscles, performed using a cable machine. It involves shrugging the shoulders upward while keeping the arms straight, focusing on contracting the traps.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0220.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0221",
+    "name": "cable side bend crunch (bosu ball)",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart, holding a cable handle in one hand.",
+      "Place the other hand on your hip.",
+      "Engage your core and slowly bend sideways towards the hand holding the cable, keeping your back straight.",
+      "Pause for a moment at the bottom of the movement, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions, then switch sides."
+    ],
+    "description": "The cable side bend crunch (bosu ball) targets the abdominal muscles, particularly the obliques, using a cable machine while standing on a BOSU ball to add instability and challenge balance.",
+    "difficulty": "advanced",
+    "category": "strength",
+    "gifUrl": "/exercises/0221.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0222",
+    "name": "cable side bend",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Stand with your feet shoulder-width apart and grasp the cable handle with one hand.",
+      "Keep your back straight and your core engaged.",
+      "Slowly bend sideways at the waist, lowering the cable handle towards your knee.",
+      "Pause for a moment, then return to the starting position.",
+      "Repeat on the other side.",
+      "Alternate sides for the desired number of repetitions."
+    ],
+    "description": "The cable side bend is an isolation exercise targeting the oblique muscles and the abs. It involves standing upright and bending sideways at the waist against resistance provided by a cable machine.",
+    "difficulty": "beginner",
+    "category": "strength",
+    "gifUrl": "/exercises/0222.gif",
+    "youtubeVideoId": null
+  },
+  {
+    "id": "0223",
+    "name": "cable side crunch",
+    "bodyPart": "waist",
+    "targetMuscle": "abs",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "cable",
+    "instructions": [
+      "Attach a cable handle to a low pulley and stand sideways to the machine.",
+      "Grasp the handle with the hand furthest from the machine and place your other hand on your hip.",
+      "Keep your feet shoulder-width apart and your knees slightly bent.",
+      "With your abs engaged, bend sideways at the waist, bringing your elbow down towards your hip.",
+      "Pause for a moment at the bottom, then slowly return to the starting position.",
+      "Repeat for the desired number of repetitions, then switch sides."
+    ],
+    "description": "The cable side crunch is an isolation exercise targeting the abdominal muscles, particularly the obliques, using a cable machine for resistance. It involves bending sideways at the waist to engage the core.",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "gifUrl": "/exercises/0223.gif",
+    "youtubeVideoId": null
+  }
+]
